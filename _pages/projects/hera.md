@@ -18,7 +18,7 @@ In November 2026, the mission released its first detailed close-up images of Dim
 <figure class="project-figure">
   <img src="/images/projects/hera/hera_afc-postdart-comparison.png"
        alt="Hera AFC image"
-       style="width: 85%;">
+       style="width: 100%;">
   <figcaption>
     Figure 1. Before and after DART's impact, below, from DART's DRACO and Hera's AFC.
   </figcaption>
