@@ -18,9 +18,14 @@ My contribution focuses on the development and assessment of autonomous GNC algo
 
 The autonomous hovering concept considers a spacecraft maintaining its position within a defined region relative to an asteroid. The concept establishes the reference frame and operational geometry used by the onboard GNC system.
 
-**[Placeholder: Insert autonomous hovering concept figure here]**
+<figure class="project-figure">
+  <img src="/images/projects/remora/hover_figure.png"
+       alt="Autonomous hovering concept">
+  <figcaption>
+    Figure 1. Autonomous hovering concept and asteroid-centred reference frame.
+  </figcaption>
+</figure>
 
-*Figure 1. Autonomous hovering concept and asteroid-centred reference frame.*
 
 ## Autonomous GNC Architecture
 
