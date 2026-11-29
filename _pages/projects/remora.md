@@ -10,9 +10,9 @@ author_profile: true
 
 ## Project Overview
 
-REMORA is a research project focused on developing autonomous guidance, navigation and control (GNC) capabilities for spacecraft operations near small bodies. The work investigates how spacecraft can navigate and perform proximity operations autonomously, with limited reliance on ground-based intervention.
+REMORA(REndezvous Mission for Orbital Reconstruction of Asteroids) is a research project focused on developing autonomous guidance, navigation and control (GNC) capabilities for spacecraft operations near small bodies. The work investigates how spacecraft can navigate and perform proximity operations autonomously, with limited reliance on ground-based intervention.
 
-My contribution focuses on the development and assessment of autonomous GNC algorithms, including spacecraft guidance, translational control and attitude manoeuvres. The initial activity focuses on autonomous hovering near an asteroid, establishing a basis for further proximity operations research.
+My contribution focuses on the development and assessment of autonomous GNC algorithms, including image-based optical navigation, spacecraft guidance, translational control and attitude manoeuvres. The initial activity focuses on autonomous hovering near an asteroid, establishing a basis for further proximity operations research.
 
 ## Autonomous Hovering Concept
 
@@ -40,7 +40,7 @@ The GNC algorithms are assessed through numerical simulations of spacecraft hove
 
 ## Laboratory Facilities and Team
 
-Hardware testing of the hovering GNC algorithms is planned at the University of Liverpool's ZeroG-Astro laboratory. The laboratory offers facilities for experimental testing of spacecraft guidance, navigation and control systems.
+Hardware testing of the hovering GNC algorithms is planned at the University of Liverpool's Zero-G AstroLab. The laboratory offers facilities for experimental testing of spacecraft guidance, navigation and control systems.
 
 **[Placeholder: Insert ZeroG-Astro laboratory photograph here]**
 
