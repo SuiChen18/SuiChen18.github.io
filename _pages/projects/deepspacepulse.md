@@ -23,7 +23,7 @@ An Extended Kalman Filter (EKF) was implemented for onboard spacecraft state est
 <figure class="project-figure">
   <img src="/images/projects/deepspacepulse/XNAV scheme.png"
        alt="XNAV scheme"
-       style="width: 100%;">
+       style="width: 70%;">
   <figcaption>
     Figure 1. Overall X-ray pulsar navigation architecture.
   </figcaption>
