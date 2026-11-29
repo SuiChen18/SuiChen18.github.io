@@ -34,7 +34,7 @@ The proposed GNC architecture integrates navigation, guidance and control blocks
 
 <figure class="project-figure">
   <img src="/images/projects/remora/hover_GNC_flowchart.png"
-       alt="Autonomous hovering concept"
+       alt="Autonomous GNC Architecture"
        style="width: 90%;">
   <figcaption>
     Figure 2. Overall architecture of the autonomous hovering GNC system.
@@ -44,15 +44,37 @@ The proposed GNC architecture integrates navigation, guidance and control blocks
 
 ## Image Processing
 
+<figure class="project-figure">
+  <img src="/images/projects/remora/asteroid_animation_with_footnote.gif"
+       alt="Asteroid animation"
+       style="width: 90%;">
+  <figcaption>
+    Figure 3. Synthetic asteroid generated during asteroid approaching.
+  </figcaption>
+</figure>
 
+<figure class="project-figure">
+  <img src="/images/projects/remora/features_outliers_ORB_0-7_anglethre0-2_5km.png"
+       alt="ORB result"
+       style="width: 90%;">
+  <figcaption>
+    Figure 4. Feature detection and tracking.
+  </figcaption>
+</figure>
 
 ## Hovering Simulation
 
-The GNC algorithms are assessed through numerical simulations of spacecraft hovering near an asteroid. The simulations examine the spacecraft trajectory, its motion relative to the hovering region and the manoeuvres required to maintain the desired position.
+The GNC algorithms are assessed through numerical simulations of spacecraft hovering near an asteroid. 
 
-**[Placeholder: Insert hovering simulation animation here]**
+<figure class="project-figure">
+  <img src="/images/projects/remora/hoverTraj_5km_48hrs_box40.png"
+       alt="Hovering simulation"
+       style="width: 90%;">
+  <figcaption>
+    Figure 5. Simulation of autonomous spacecraft hovering near an asteroid.
+  </figcaption>
+</figure>
 
-*Figure 3. Simulation of autonomous spacecraft hovering near an asteroid.*
 
 ## Laboratory Facilities and Team
 
