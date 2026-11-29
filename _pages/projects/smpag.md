@@ -21,7 +21,7 @@ The UK delegation investigates the use of ion beam deflection to gradually alter
 <figure class="project-figure">
   <img src="/images/projects/smpag/IBD_concept.png"
        alt="IBD concept"
-       style="width: 70%;">
+       style="width: 90%;">
   <figcaption>
     Figure 1. Concept of ion beam deflection operations near asteroid 2026 PDC27.
   </figcaption>
