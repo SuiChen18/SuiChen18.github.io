@@ -42,6 +42,10 @@ The proposed GNC architecture integrates navigation, guidance and control blocks
 </figure>
 
 
+## Image Processing
+
+
+
 ## Hovering Simulation
 
 The GNC algorithms are assessed through numerical simulations of spacecraft hovering near an asteroid. The simulations examine the spacecraft trajectory, its motion relative to the hovering region and the manoeuvres required to maintain the desired position.
