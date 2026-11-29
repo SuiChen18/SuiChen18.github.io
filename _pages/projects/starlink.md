@@ -32,7 +32,7 @@ The initial study examined the Starlink Generation 1 constellation using satelli
 <figure class="project-figure">
   <img src="/images/projects/starlink/simulation_florchart.png"
        alt="Starlink simulation_florchart"
-       style="width: 70%;">
+       style="width: 90%;">
   <figcaption>
     Figure 2. Conjunction assessment simulation flowchart.
   </figcaption>
