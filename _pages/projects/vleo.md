@@ -19,32 +19,48 @@ My work focused on analysing orbital decay and developing electric propulsion-ba
 
 Solar activity was forecast using observations from previous solar cycles and incorporated into the atmospheric density model.
 
+<figure class="project-figure">
+  <img src="/images/projects/vleo/SC25pre_2.png"
+       alt="Solar cycle 25 prediction"
+       style="width: 70%;">
+  <figcaption>
+    Figure 1. Prediction of Solar Cycle 25 based on observation data from the previous solar cycles.
+  </figcaption>
+</figure>
 
-A numerical orbit propagation framework was developed to predict the satellite's orbital evolution under atmospheric drag and other perturbations.
+A numerical orbit propagation was developed to predict the satellite's orbital evolution under atmospheric drag and other perturbations in VLEO. Under the adopted Solar Cycle 23-based forecast, the satellite was predicted to re-enter the atmosphere approximately two months after deployment at 300 km if no orbit maintenance manoeuvres were performed.
+
+<figure class="project-figure">
+  <img src="/images/projects/vleo/decay_traj_comparison_J2.png"
+       alt="Traj decay"
+       style="width: 70%;">
+  <figcaption>
+    Figure 2. Predicted orbital decay under different solar activity models.
+  </figcaption>
+</figure>
 
 
+## Orbit Maintenance and Manoeuvre Strategies
 
-Electric propulsion manoeuvre strategies were then investigated to compensate for atmospheric drag and maintain the desired operational altitude. The analysis considered different target altitudes, allowable altitude drops, and thruster firing durations.
+Electric propulsion manoeuvre strategies were investigated to compensate for atmospheric drag and maintain the desired operational altitude. The analysis considered different target altitudes, allowable altitude drops, and thruster firing durations. The ΔV requirements, thrusting frequency and thrust magnitude for different orbit maintenance strategies were quantified.
 
-**[Placeholder: Insert orbital decay prediction results here]**
+<figure class="project-figure">
+  <img src="/images/projects/vleo/deltaV_contour.png"
+       alt="Traj decay"
+       style="width: 70%;">
+  <figcaption>
+    Figure 3. Orbit maintenance ΔV requirements across different operational altitudes and altitude drop thresholds.
+  </figcaption>
+</figure>
 
-*Figure 1. Predicted orbital decay under different solar activity models.*
-
-## Simulation Results
-
-The simulations examined the satellite's natural orbital lifetime without active orbit maintenance and the propulsion requirements for sustained VLEO operations.
-
-The results highlighted the strong influence of solar activity modelling on orbital lifetime prediction. Under the adopted Solar Cycle 23-based forecast, the satellite was predicted to re-enter the atmosphere approximately two months after deployment at 300 km if no orbit maintenance manoeuvres were performed.
-
-The study also quantified the ΔV requirements, thrusting frequency and thrust magnitude for different orbit maintenance strategies.
-
-**[Placeholder: Insert ΔV and thrusting frequency results here]**
-
-*Figure 2. Orbit maintenance requirements across different operational altitudes and altitude drop thresholds.*
-
-**[Placeholder: Insert thrust magnitude results here]**
-
-*Figure 3. Required thrust magnitude for different manoeuvre firing durations.*
+<figure class="project-figure">
+  <img src="/images/projects/vleo/deltaV_contour.png"
+       alt="Traj decay"
+       style="width: 70%;">
+  <figcaption>
+    Figure 4. Orbit maintenance thrusting frequency requirements across different operational altitudes and altitude drop thresholds.
+  </figcaption>
+</figure>
 
 
 [Back to Projects & Missions](/projects/)
