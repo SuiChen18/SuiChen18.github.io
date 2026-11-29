@@ -40,27 +40,19 @@ An Extended Kalman Filter (EKF) was implemented for onboard spacecraft state est
 
 ## Navigation Performance and Results
 
-The navigation framework was evaluated in two representative scenarios: a spacecraft on an Earth–Jupiter interplanetary transfer and a satellite in a 600 km Low Earth Orbit (LEO).
+<figure class="project-figure">
+  <img src="/images/projects/deepspacepulse/filter_pos_RTN_crab_3_6hrs_20MC_LEO.png"
+       alt="XNAV filter pos results"
+       style="width: 70%;">
+  <figcaption>
+    Figure 3. X-ray pulsar navigation EKF performance.
+  </figcaption>
+</figure>
 
-The simulations investigated the effects of pulsar selection, detector effective area, observation duration and timing-model uncertainty on navigation performance. A key finding was the trade-off between short-term positioning accuracy and long-term autonomous operation.
-
-**[Placeholder: Insert LEO navigation performance plot here]**
-
-*Figure 2. XNAV positioning performance in Low Earth Orbit.*
-
-**[Placeholder: Insert Earth–Jupiter transfer navigation results here]**
-
-*Figure 3. XNAV positioning performance during an Earth–Jupiter transfer.*
-
-**[Placeholder: Insert pulsar timing stability / long-term navigation comparison here]**
-
-*Figure 4. Comparison of navigation performance using pulsar combinations with different timing stability.*
 
 ## Research Impact
 
-The results show that practical autonomous X-ray pulsar navigation requires more than selecting the brightest available pulsars. Navigation accuracy, pulsar timing stability, observation geometry and source visibility must be considered together.
-
-The work establishes an end-to-end framework for assessing these factors and their combined effects on spacecraft navigation performance, supporting the development of future compact and autonomous XNAV systems for deep-space exploration.
+The work establishes an end-to-end framework for assessing several pulsar selection criteria and their combined effects on spacecraft navigation performance, supporting the development of future compact and autonomous XNAV systems for Earth-based and deep-space exploration.
 
 
 [Back to Projects & Missions](/projects/)
