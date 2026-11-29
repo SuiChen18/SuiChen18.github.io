@@ -1,7 +1,6 @@
-
 ---
-title: "Hera Mission"
 permalink: /projects/hera/
+title: "Hera Mission"
 layout: single
 author_profile: true
 
