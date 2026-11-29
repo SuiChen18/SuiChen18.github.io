@@ -6,7 +6,7 @@ author_profile: true
 
 ---
 
-# Planetary Defence SMPAG Exercise
+# Hovering GNC for Ion Beam Deflection Proximity Operations
 
 ## Project Overview
 
