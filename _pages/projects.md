@@ -7,8 +7,6 @@ author_profile: true
 
 My research and engineering work focuses on autonomous spacecraft guidance, navigation and control (GNC), particularly for proximity operations around small bodies. My work also covers optical navigation, X-ray pulsar navigation, spacecraft dynamics and space situational awareness. The projects below highlight my contributions to current research activities, space missions and previous engineering studies.
 
-## Autonomous GNC and Proximity Operations
-
 <div class="project-grid">
 
   <a class="project-card" href="/projects/remora/">
@@ -27,12 +25,6 @@ My research and engineering work focuses on autonomous spacecraft guidance, navi
     </div>
   </a>
 
-</div>
-
-## Autonomous Navigation and Space Missions
-
-<div class="project-grid">
-
   <a class="project-card" href="/projects/hera/">
     <img src="/images/projects/hera.jpg" alt="ESA Hera mission">
     <div class="project-card-content">
@@ -49,11 +41,6 @@ My research and engineering work focuses on autonomous spacecraft guidance, navi
     </div>
   </a>
 
-</div>
-
-## Orbital Dynamics and Space Situational Awareness
-
-<div class="project-grid">
 
   <a class="project-card" href="/projects/vleo/">
     <img src="/images/projects/vleo.jpg" alt="VLEO satellite operations">
