@@ -1,9 +1,9 @@
-
 ---
 layout: archive
 title: "Research"
 permalink: /research/
 author_profile: true
+
 ---
 
 My research focuses on spacecraft guidance, navigation and control, with particular interests in autonomous operations, small-body exploration and deep-space navigation.
