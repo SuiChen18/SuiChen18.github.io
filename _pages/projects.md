@@ -5,49 +5,70 @@ author_profile: true
 
 ---
 
-I have been involved in space mission-related research and the development of autonomous spacecraft technologies. This page highlights selected missions and research projects, together with my contributions.
+My research and engineering work covers autonomous spacecraft guidance, navigation and control, optical navigation, spacecraft dynamics and space mission analysis. The projects below highlight my contributions to current research activities and previous mission-related studies.
 
-# Space Missions
+## Autonomous GNC and Proximity Operations
 
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px;">
+<div class="project-grid">
 
-<div>
-  <img src="/images/projects/hera.jpg" alt="ESA Hera mission" style="width:100%; height:200px; object-fit:cover; border-radius:6px;">
-  <h3>Hera Mission – ESA</h3>
-  <p><strong>Research area:</strong> Asteroid Image Processing and Particle Tracking</p>
-  <p>ESA's Hera mission investigates the Didymos binary asteroid system following NASA's DART impact experiment.</p>
-  <p>My work involves processing spacecraft imagery, detecting and tracking particles, and analysing their motion in the Didymos system.</p>
-  <p><a href="https://www.esa.int/Space_Safety/Hera">Mission website →</a></p>
+  <a class="project-card" href="/projects/remora/">
+    <img src="/images/projects/remora.jpg" alt="REMORA autonomous hovering GNC">
+    <div class="project-card-content">
+      <h3>REMORA</h3>
+      <p>Autonomous Hovering GNC</p>
+    </div>
+  </a>
+
+  <a class="project-card" href="/projects/smpag/">
+    <img src="/images/projects/ibd.jpg" alt="Planetary defence SMPAG exercise">
+    <div class="project-card-content">
+      <h3>Planetary Defence SMPAG Exercise</h3>
+      <p>Hovering GNC for Ion-Beam Deflection</p>
+    </div>
+  </a>
+
 </div>
 
+## Autonomous Navigation and Space Missions
+
+<div class="project-grid">
+
+  <a class="project-card" href="/projects/hera/">
+    <img src="/images/projects/hera.jpg" alt="ESA Hera mission">
+    <div class="project-card-content">
+      <h3>Hera Mission</h3>
+      <p>Image Processing and Boulder/Particle Tracking</p>
+    </div>
+  </a>
+
+  <a class="project-card" href="/projects/deepspacepulse/">
+    <img src="/images/projects/xnav_2.jpg" alt="DeepSpacePULSE X-ray pulsar navigation">
+    <div class="project-card-content">
+      <h3>DeepSpacePULSE</h3>
+      <p>Autonomous X-ray Pulsar Navigation</p>
+    </div>
+  </a>
+
 </div>
 
-# Research Projects
+## Orbital Dynamics and Space Situational Awareness
 
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px;">
+<div class="project-grid">
 
-<div>
-  <img src="/images/projects/remora.jpg" alt="Asteroid hovering and spacecraft operations" style="width:100%; height:200px; object-fit:cover; border-radius:6px;">
-  <h3>REMORA – Autonomous Spacecraft Operations</h3>
-  <p><strong>Research area:</strong> Guidance, Navigation and Control</p>
-  <p>Research into autonomous spacecraft operations near small bodies.</p>
-  <p>My work focuses on autonomous hovering GNC architectures, including guidance and control strategies, optical navigation integration and spacecraft attitude manoeuvres.</p>
-</div>
+  <a class="project-card" href="/projects/vleo/">
+    <img src="/images/projects/vleo.jpg" alt="VLEO satellite operations">
+    <div class="project-card-content">
+      <h3>VLEO Satellite Operations</h3>
+      <p>Orbital Dynamics and Propulsion-Based Orbit Maintenance</p>
+    </div>
+  </a>
 
-<div>
-  <img src="/images/projects/ibd.jpg" alt="Asteroid deflection concept" style="width:100%; height:200px; object-fit:cover; border-radius:6px;">
-  <h3>Planetary Defence - Hovering GNC for Ion Beam Deflection</h3>
-  <p><strong>Research area:</strong> Planetary Defence and Spacecraft GNC</p>
-  <p>Research into spacecraft operations for a hypothetical asteroid threat scenario.</p>
-  <p>My contribution focuses on hovering GNC simulations and the assessment of spacecraft control requirements for the proposed deflection scenario.</p>
-</div>
-
-<div>
-  <img src="/images/projects/xnav.jpg" alt="X-ray pulsar and neutron star" style="width:100%; height:200px; object-fit:cover; border-radius:6px;">
-  <h3>X-ray Pulsar Navigation</h3>
-  <p><strong>Research area:</strong> Autonomous Deep-Space Navigation</p>
-  <p>My doctoral research investigated the use of X-ray pulsars for autonomous spacecraft navigation.</p>
-  <p>This work involved developing and assessing navigation algorithms and state estimation techniques using X-ray pulsar measurements.</p>
-</div>
+  <a class="project-card" href="/projects/starlink/">
+    <img src="/images/projects/starlink.jpg" alt="Starlink constellation">
+    <div class="project-card-content">
+      <h3>Starlink Constellation</h3>
+      <p>Satellite Conjunction Characterisation and Assessment</p>
+    </div>
+  </a>
 
 </div>
