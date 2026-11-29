@@ -20,9 +20,23 @@ The navigation architecture integrates pulsar selection, X-ray observation model
 
 An Extended Kalman Filter (EKF) was implemented for onboard spacecraft state estimation. The overall framework also accounts for pulsar timing stability, spacecraft–pulsar geometry and source visibility when selecting suitable pulsars for navigation.
 
-**[Placeholder: Insert overall XNAV algorithm pipeline or architecture diagram here]**
+<figure class="project-figure">
+  <img src="/images/projects/deepspacepulse/XNAV scheme.png"
+       alt="XNAV scheme"
+       style="width: 100%;">
+  <figcaption>
+    Figure 1. Overall X-ray pulsar navigation architecture.
+  </figcaption>
+</figure>
 
-*Figure 1. End-to-end autonomous X-ray pulsar navigation architecture.*
+<figure class="project-figure">
+  <img src="/images/projects/deepspacepulse/xnav_navigation.png"
+       alt="XNAV navigation"
+       style="width: 100%;">
+  <figcaption>
+    Figure 2. X-ray pulsar navigation blocks.
+  </figcaption>
+</figure>
 
 ## Navigation Performance and Results
 
