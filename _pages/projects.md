@@ -36,7 +36,7 @@ I have been involved in space mission-related research and the development of au
 
 <div>
   <img src="/images/projects/ibd.jpg" alt="Asteroid deflection concept" style="width:100%; height:200px; object-fit:cover; border-radius:6px;">
-  <h3>IBD – Impactor-Based Deflection</h3>
+  <h3>Planetary Defence - Hovering GNC for Ion Beam Deflection</h3>
   <p><strong>Research area:</strong> Planetary Defence and Spacecraft GNC</p>
   <p>Research into spacecraft operations for a hypothetical asteroid threat scenario.</p>
   <p>My contribution focuses on hovering GNC simulations and the assessment of spacecraft control requirements for the proposed deflection scenario.</p>
