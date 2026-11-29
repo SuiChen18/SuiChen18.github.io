@@ -62,7 +62,7 @@ The proposed GNC architecture integrates navigation, guidance and control blocks
   </figcaption>
 </figure>
 
-## Hovering Simulation
+## Hovering GNC Simulation
 
 The GNC algorithms are assessed through numerical simulations of spacecraft hovering near an asteroid. 
 
@@ -97,10 +97,6 @@ Hardware testing of the GNC algorithms is planned at the University of Liverpool
     Figure 7. REMORA research team at the Zero-G AstroLab.
   </figcaption>
 </figure>
-
-
-
-
 
 
 
