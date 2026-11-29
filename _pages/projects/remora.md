@@ -1,19 +1,57 @@
 ---
 permalink: /projects/remora/
-title: "REMORA - Autonomous Hovering GNC"
+title: "REMORA"
+layout: single
 author_profile: true
 
 ---
 
-This page will contain a detailed overview of my work on autonomous hovering GNC, including the guidance algorithms, spacecraft dynamics simulations, attitude control and performance analysis.
+# Autonomous GNC for Small-Body Proximity Operations
 
-**Technical areas**
-- Autonomous hovering GNC
-- Receding Horizon Control
-- Two-impulse direct control
-- Spacecraft attitude control
-- Simulation and performance analysis
+## Project Overview
 
-*Detailed project content coming soon.*
+REMORA is a research project focused on developing autonomous guidance, navigation and control (GNC) capabilities for spacecraft operations near small bodies. The work investigates how spacecraft can navigate and perform proximity operations autonomously, with limited reliance on ground-based intervention.
+
+My contribution focuses on the development and assessment of autonomous GNC algorithms, including spacecraft guidance, translational control and attitude manoeuvres. The initial activity focuses on autonomous hovering near an asteroid, establishing a basis for further proximity operations research.
+
+## Autonomous Hovering Concept
+
+The autonomous hovering concept considers a spacecraft maintaining its position within a defined region relative to an asteroid. The concept establishes the reference frame and operational geometry used by the onboard GNC system.
+
+**[Placeholder: Insert autonomous hovering concept figure here]**
+
+*Figure 1. Autonomous hovering concept and asteroid-centred reference frame.*
+
+## Autonomous GNC Architecture
+
+The proposed GNC architecture integrates navigation, guidance and control to support autonomous hovering operations. The navigation system estimates the spacecraft state, while the guidance and control algorithms monitor its position relative to the hovering region and calculate corrective manoeuvres when required. An attitude-control function aligns the spacecraft thruster with the commanded manoeuvre direction.
+
+**[Placeholder: Insert overall GNC architecture flowchart here]**
+
+*Figure 2. Overall architecture of the autonomous hovering GNC system.*
+
+## Hovering Simulation
+
+The GNC algorithms are assessed through numerical simulations of spacecraft hovering near an asteroid. The simulations examine the spacecraft trajectory, its motion relative to the hovering region and the manoeuvres required to maintain the desired position.
+
+**[Placeholder: Insert hovering simulation animation here]**
+
+*Figure 3. Simulation of autonomous spacecraft hovering near an asteroid.*
+
+## Laboratory Facilities and Team
+
+Hardware testing of the hovering GNC algorithms is planned at the University of Liverpool's ZeroG-Astro laboratory. The laboratory offers facilities for experimental testing of spacecraft guidance, navigation and control systems.
+
+**[Placeholder: Insert ZeroG-Astro laboratory photograph here]**
+
+*Figure 4. ZeroG-Astro laboratory facilities, University of Liverpool.*
+
+**[Placeholder: Insert group photograph here]**
+
+*Figure 5. REMORA research team at the ZeroG-Astro laboratory.*
+
+
+
+
 
 [Back to Projects & Missions](/projects/)
