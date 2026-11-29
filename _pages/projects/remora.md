@@ -1,6 +1,6 @@
 ---
 permalink: /projects/remora/
-title: "REMORA — Autonomous Hovering GNC"
+title: "REMORA - Autonomous Hovering GNC"
 author_profile: true
 
 ---
