@@ -47,7 +47,7 @@ The proposed GNC architecture integrates navigation, guidance and control blocks
 <figure class="project-figure">
   <img src="/images/projects/remora/asteroid_animation_with_footnote.gif"
        alt="Asteroid animation"
-       style="width: 90%;">
+       style="width: 70%;">
   <figcaption>
     Figure 3. Synthetic asteroid generated during asteroid approaching.
   </figcaption>
@@ -56,7 +56,7 @@ The proposed GNC architecture integrates navigation, guidance and control blocks
 <figure class="project-figure">
   <img src="/images/projects/remora/features_outliers_ORB_0-7_anglethre0-2_5km.png"
        alt="ORB result"
-       style="width: 90%;">
+       style="width: 80%;">
   <figcaption>
     Figure 4. Feature detection and tracking.
   </figcaption>
@@ -69,7 +69,7 @@ The GNC algorithms are assessed through numerical simulations of spacecraft hove
 <figure class="project-figure">
   <img src="/images/projects/remora/hoverTraj_5km_48hrs_box40.png"
        alt="Hovering simulation"
-       style="width: 90%;">
+       style="width: 100%;">
   <figcaption>
     Figure 5. Simulation of autonomous spacecraft hovering near an asteroid.
   </figcaption>
