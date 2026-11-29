@@ -78,15 +78,27 @@ The GNC algorithms are assessed through numerical simulations of spacecraft hove
 
 ## Laboratory Facilities and Team
 
-Hardware testing of the hovering GNC algorithms is planned at the University of Liverpool's Zero-G AstroLab. The laboratory offers facilities for experimental testing of spacecraft guidance, navigation and control systems.
+Hardware testing of the GNC algorithms is planned at the University of Liverpool's Zero-G AstroLab, which offers facilities for experimental testing.
 
-**[Placeholder: Insert ZeroG-Astro laboratory photograph here]**
+<figure class="project-figure">
+  <img src="/images/projects/remora/zerogLab.png"
+       alt="ZeroG AstroLab facility"
+       style="width: 80%;">
+  <figcaption>
+    Figure 6. Testing facilities in the Zero-G AstroLab, University of Liverpool.
+  </figcaption>
+</figure>
 
-*Figure 4. ZeroG-Astro laboratory facilities, University of Liverpool.*
+<figure class="project-figure">
+  <img src="/images/projects/remora/zerogLab_team.png"
+       alt="ZeroG AstroLab facility"
+       style="width: 80%;">
+  <figcaption>
+    Figure 7. REMORA research team at the Zero-G AstroLab.
+  </figcaption>
+</figure>
 
-**[Placeholder: Insert group photograph here]**
 
-*Figure 5. REMORA research team at the ZeroG-Astro laboratory.*
 
 
 
