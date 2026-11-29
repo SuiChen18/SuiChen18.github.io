@@ -1,5 +1,6 @@
 
 ---
+layout: archive
 permalink: /technical-expertise/
 title: "Technical Expertise"
 author_profile: true
