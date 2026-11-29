@@ -7,12 +7,11 @@ redirect_from:
   - /about.html
 ---
 
-I am a Postdoctoral Research Associate in the Department of Mechanical and Aerospace Engineering at the University of Liverpool, UK. I received my PhD in Aerospace Engineering from Politecnico di Milano, Italy, where my research focused on spacecraft guidance, navigation and control.
+I am an Aerospace Engineer and Postdoctoral Research Associate at the University of Liverpool, working on guidance, navigation and control (GNC) for autonomous spacecraft operations near small bodies.
 
-My research interests lie in autonomous spacecraft operations, astrodynamics and navigation, with a particular focus on small-body exploration. My current research focuses on the development of autonomous guidance, navigation and control (GNC) systems for spacecraft operating in the vicinity of asteroids, including autonomous hovering and proximity operations.
+My current research focuses on autonomous hovering GNC, optical navigation and spacecraft image processing. I develop and assess navigation and guidance algorithms, spacecraft dynamics simulations and autonomous manoeuvre strategies for small-body missions.
 
-I am also interested in optical navigation, image processing and feature tracking for spacecraft navigation, as well as X-ray pulsar-based navigation for deep-space applications.
+I completed my PhD in Aerospace Engineering at Politecnico di Milano, where I worked on X-ray pulsar navigation for deep-space applications. I also hold an MEng in Aeronautical Engineering from Imperial College London.
 
-Before joining the University of Liverpool, I completed an MEng in Aeronautical Engineering at Imperial College London and conducted research at the Institute of Space Sciences (ICE-CSIC) in Barcelona.
+My interests include autonomous spacecraft navigation, relative motion estimation, guidance and control algorithms, and the development and validation of GNC systems for future space missions.
 
-My broader research goal is to develop reliable and autonomous navigation and control techniques for future space exploration missions.
