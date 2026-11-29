@@ -20,29 +20,61 @@ A high-resolution conjunction assessment framework was developed to identify clo
 
 The initial study examined the Starlink Generation 1 constellation using satellite orbital data. The work was subsequently extended to a proposed Generation 2A configuration, covering three orbital shells. For this larger constellation, a multi-stage smart sieve method was implemented to improve conjunction detection efficiency while retaining high detection resolution.
 
-**[Placeholder: Insert constellation simulation or conjunction detection flowchart]**
+<figure class="project-figure">
+  <img src="/images/projects/starlink/initial3D_shell2.png"
+       alt="Starlink initial3D_shell2"
+       style="width: 70%;">
+  <figcaption>
+    Figure 1. Starlink Generation 2A constellation configuration (Shell 2).
+  </figcaption>
+</figure>
 
-*Figure 1. Starlink constellation configuration and conjunction assessment framework.*
+<figure class="project-figure">
+  <img src="/images/projects/starlink/simulation_florchart.png"
+       alt="Starlink simulation_florchart"
+       style="width: 70%;">
+  <figcaption>
+    Figure 2. Conjunction assessment simulation flowchart.
+  </figcaption>
+</figure>
 
-## Key Findings
+## Conjunction Classification
 
-The analysis showed that conjunctions within a constellation can have substantially different encounter geometries and relative velocities. Three main types were identified:
+<figure class="project-figure">
+  <img src="/images/projects/starlink/EncAngle_categories_00054.pdf"
+       alt="Starlink categories"
+       style="width: 70%;">
+  <figcaption>
+    Figure 3. Classification of conjunctions according to their encounter geometry and relative velocity.
+  </figcaption>
+</figure>
 
-- **Coplanar conjunctions:** Low-relative-velocity encounters between satellites in nearly the same orbital plane, largely driven by differential drag.
-- **Near-coplanar conjunctions:** Encounters between satellites in closely spaced orbital planes, often occurring at higher latitudes.
-- **Out-of-plane conjunctions:** Higher-relative-velocity encounters between satellites in more widely separated orbital planes, with many occurring closer to the equator.
+## Relative Motion between Satellites in Conjunction
 
-The Generation 1 study also found that 55.64% of the detected conjunctions involved satellites still raising their orbits. Coplanar conjunctions had collision probabilities around 10⁻⁷, approximately one order of magnitude higher than the other two categories.
+<figure class="project-figure">
+  <img src="/images/projects/starlink/refined_traj_linear_maxDeltaV.png"
+       alt="Starlink refined_traj_linear_maxDeltaV"
+       style="width: 70%;">
+  <figcaption>
+    Figure 4. Relative motion between two satellites in conjunction with high relative velocity.
+  </figcaption>
+</figure>
 
-In the Generation 2A follow-on analysis, 19,964 conjunction pairs with miss distances below 1 km were identified over a 10-day simulation. The results showed that the three conjunction types occurred in different proportions, with out-of-plane encounters accounting for the largest share.
+<figure class="project-figure">
+  <img src="/images/projects/starlink/refined_traj_CW_minDeltaR.png"
+       alt="Starlink refined_traj_CW_minDeltaR"
+       style="width: 70%;">
+  <figcaption>
+    Figure 5. Relative motion between two satellites in conjunction with low relative velocity.
+  </figcaption>
+</figure>
 
-**[Placeholder: Insert conjunction location or relative-velocity classification results]**
 
-*Figure 2. Classification of conjunctions according to their encounter geometry and relative velocity.*
-
-## Relevance to Space Safety
+## Relevance to Space Safety & Space Situational Awareness
 
 This work highlights the importance of considering not only the number of close approaches, but also their underlying orbital dynamics. Understanding the encounter geometry, relative velocity and location can help distinguish different conjunction scenarios and support the selection of suitable collision avoidance strategies for large satellite constellations.
+
+This work contributes to a better understanding of the dynamics of close encounters within large satellite constellations, and how different conjunction scenarios may require different collision avoidance responses. The results are important for developing more effective space situational awareness and more autonomous, resilient collision avoidance strategies in an increasingly congested orbital environment.
 
 
 [Back to Projects & Missions](/projects/)
