@@ -43,7 +43,7 @@ The initial study examined the Starlink Generation 1 constellation using satelli
 <figure class="project-figure">
   <img src="/images/projects/starlink/EncAngle_categories_00054-1.png"
        alt="Starlink categories"
-       style="width: 70%;">
+       style="width: 60%;">
   <figcaption>
     Figure 3. Classification of conjunctions according to their encounter geometry and relative velocity.
   </figcaption>
