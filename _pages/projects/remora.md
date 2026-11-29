@@ -35,7 +35,7 @@ The proposed GNC architecture integrates navigation, guidance and control to sup
 <figure class="project-figure">
   <img src="/images/projects/remora/hover_GNC_flowchart.png"
        alt="Autonomous hovering concept"
-       style="width: 60%;">
+       style="width: 80%;">
   <figcaption>
     Figure 2. Overall architecture of the autonomous hovering GNC system.
   </figcaption>
