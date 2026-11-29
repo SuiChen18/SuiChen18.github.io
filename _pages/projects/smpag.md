@@ -19,7 +19,7 @@ I am part of the UK SMPAG delegation team, contributing to the assessment of ion
 The UK delegation investigates the use of ion beam deflection to gradually alter the asteroid's trajectory through the continuous transfer of momentum from a spacecraft-mounted ion thruster. The study examines mission performance, proximity operations, and the long-term evolution of the deflected asteroid's trajectory.
 
 <figure class="project-figure">
-  <img src="/images/projects/ibd.png"
+  <img src="/images/projects/ibd.jpg"
        alt="IBD concept"
        style="width: 70%;">
   <figcaption>
