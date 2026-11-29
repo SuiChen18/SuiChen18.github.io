@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Research"
+title: "Technical Expertise"
 permalink: /research/
 author_profile: true
 
