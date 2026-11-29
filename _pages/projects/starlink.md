@@ -72,8 +72,6 @@ The initial study examined the Starlink Generation 1 constellation using satelli
 
 ## Relevance to Space Safety & Space Situational Awareness
 
-This work highlights the importance of considering not only the number of close approaches, but also their underlying orbital dynamics. Understanding the encounter geometry, relative velocity and location can help distinguish different conjunction scenarios and support the selection of suitable collision avoidance strategies for large satellite constellations.
-
 This work contributes to a better understanding of the dynamics of close encounters within large satellite constellations, and how different conjunction scenarios may require different collision avoidance responses. The results are important for developing more effective space situational awareness and more autonomous, resilient collision avoidance strategies in an increasingly congested orbital environment.
 
 
