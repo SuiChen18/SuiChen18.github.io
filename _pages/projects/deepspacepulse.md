@@ -18,7 +18,7 @@ The project was developed at both Politecnico di Milano, Italy and Institute of 
 
 The navigation architecture integrates pulsar selection, X-ray observation modelling and spacecraft state estimation. Real observations from NASA's NICER mission were used to develop an observation-driven measurement model, allowing navigation performance to be assessed under realistic detector conditions.
 
-An Extended Kalman Filter (EKF) was implemented for onboard spacecraft state estimation. The overall framework also accounts for pulsar timing stability, spacecraft–pulsar geometry and source visibility when selecting suitable pulsars for navigation.
+An Extended Kalman Filter (EKF) was implemented for onboard spacecraft state estimation. The overall framework also accounts for pulsar timing stability, spacecraft-pulsar geometry and source visibility when selecting suitable pulsars for navigation.
 
 <figure class="project-figure">
   <img src="/images/projects/deepspacepulse/XNAV scheme.png"
