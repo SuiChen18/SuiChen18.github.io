@@ -14,6 +14,8 @@ DeepSpacePULSE (A New X-ray Pulsar Navigation System for Deep Space Exploration)
 
 The project was developed at both Politecnico di Milano, Italy and Institute of Space Sciences (ICE-CSIC) in Barcelona, Spain. As the project lead, I developed the end-to-end X-ray pulsar navigation algorithm pipeline, covering pulsar characterisation and selection, observation-based measurement modelling, observation strategy and onboard navigation filtering.
 
+In the video below, I introduce the X-ray pulsar navigation concept and its potential application to sustainable space exploration.
+
 <div class="project-video">
   <iframe
     src="https://www.youtube-nocookie.com/embed/X1BHo7fR-Hg"
