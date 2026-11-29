@@ -41,7 +41,7 @@ The initial study examined the Starlink Generation 1 constellation using satelli
 ## Conjunction Classification
 
 <figure class="project-figure">
-  <img src="/images/projects/starlink/EncAngle_categories_00054.png"
+  <img src="/images/projects/starlink/EncAngle_categories_00054-1.png"
        alt="Starlink categories"
        style="width: 70%;">
   <figcaption>
