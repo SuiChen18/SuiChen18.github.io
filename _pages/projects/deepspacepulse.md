@@ -1,7 +1,6 @@
-
 ---
-title: "DeepSpacePULSE"
 permalink: /projects/deepspacepulse/
+title: "DeepSpacePULSE"
 layout: single
 author_profile: true
 
@@ -13,7 +12,7 @@ author_profile: true
 
 DeepSpacePULSE (A New X-ray Pulsar Navigation System for Deep Space Exploration) investigated the feasibility of using X-ray pulsars as natural navigation beacons for autonomous spacecraft navigation. Unlike conventional navigation methods that rely on ground-based tracking or Earth-based infrastructure, X-ray pulsars offer stable celestial references that can support spacecraft state estimation independently of their distance from Earth.
 
-The project was developed at the Institute of Space Sciences (ICE-CSIC) in Barcelona, Spain. As the project lead, I developed the end-to-end X-ray pulsar navigation algorithm pipeline, covering pulsar characterisation and selection, observation-based measurement modelling, observation strategy and onboard navigation.
+The project was developed at both Politecnico di Milano, Italy and Institute of Space Sciences (ICE-CSIC) in Barcelona, Spain. As the project lead, I developed the end-to-end X-ray pulsar navigation algorithm pipeline, covering pulsar characterisation and selection, observation-based measurement modelling, observation strategy and onboard navigation filtering.
 
 ## Autonomous X-ray Pulsar Navigation
 
