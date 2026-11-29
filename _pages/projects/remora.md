@@ -20,7 +20,8 @@ The autonomous hovering concept considers a spacecraft maintaining its position 
 
 <figure class="project-figure">
   <img src="/images/projects/remora/hover_figure.png"
-       alt="Autonomous hovering concept">
+       alt="Autonomous hovering concept"
+       style="width: 70%;">
   <figcaption>
     Figure 1. Autonomous hovering concept and asteroid-centred reference frame.
   </figcaption>
