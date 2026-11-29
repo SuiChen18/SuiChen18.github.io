@@ -1,8 +1,6 @@
-
 ---
-layout: archive
-permalink: /technical-expertise/
 title: "Technical Expertise"
+permalink: /technical-expertise/
 author_profile: true
 
 ---
