@@ -23,7 +23,7 @@ The initial study examined the Starlink Generation 1 constellation using satelli
 <figure class="project-figure">
   <img src="/images/projects/starlink/initial3D_shell2.png"
        alt="Starlink initial3D_shell2"
-       style="width: 70%;">
+       style="width: 50%;">
   <figcaption>
     Figure 1. Starlink Generation 2A constellation configuration (Shell 2).
   </figcaption>
@@ -54,7 +54,7 @@ The initial study examined the Starlink Generation 1 constellation using satelli
 <figure class="project-figure">
   <img src="/images/projects/starlink/refined_traj_linear_maxDeltaV.png"
        alt="Starlink refined_traj_linear_maxDeltaV"
-       style="width: 70%;">
+       style="width: 80%;">
   <figcaption>
     Figure 4. Relative motion between two satellites in conjunction with high relative velocity.
   </figcaption>
@@ -63,7 +63,7 @@ The initial study examined the Starlink Generation 1 constellation using satelli
 <figure class="project-figure">
   <img src="/images/projects/starlink/refined_traj_CW_minDeltaR.png"
        alt="Starlink refined_traj_CW_minDeltaR"
-       style="width: 70%;">
+       style="width: 80%;">
   <figcaption>
     Figure 5. Relative motion between two satellites in conjunction with low relative velocity.
   </figcaption>
