@@ -94,7 +94,7 @@ Hardware testing of the GNC algorithms is planned at the University of Liverpool
        alt="ZeroG AstroLab facility"
        style="width: 80%;">
   <figcaption>
-    Figure 7. REMORA research team at the Zero-G AstroLab.
+    Figure 7. REMORA research team at the Zero-G AstroLab, University of Liverpool.
   </figcaption>
 </figure>
 
