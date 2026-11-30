@@ -5,34 +5,37 @@ author_profile: true
 
 ---
 
-## Current Research
+## Autonomous Guidance, Navigation and Control (GNC)
 
-### Autonomous Guidance, Navigation and Control (GNC)
+My work focuses on the development and assessment of autonomous GNC algorithms for spacecraft proximity operations near small bodies. This includes hovering guidance and control, spacecraft motion monitoring, corrective manoeuvre calculation and attitude control for thruster alignment. I have investigated both direct-impulse control and receding-horizon control strategies, supported by spacecraft dynamics simulations and sensitivity analysis.
 
-My current research focuses on autonomous spacecraft operations around small bodies, with particular emphasis on hovering and proximity operations. My work involves developing guidance and control strategies, monitoring spacecraft motion relative to a target position, and calculating corrective manoeuvres to maintain the desired operating conditions. I also work on the integration of navigation, attitude control and propulsion considerations within an autonomous GNC architecture.
+I also work on GNC algorithms for planetary-defence applications, including spacecraft hovering and attitude control for ion-beam deflection operations. This involves maintaining a prescribed stand-off distance from an asteroid while controlling the spacecraft pointing direction towards the target.
 
-### Optical Navigation and Image Processing
+## Optical Navigation and Image Processing
 
-My current research also covers image-based navigation for spacecraft operating near small bodies. This includes feature detection and tracking, visual odometry, and the use of optical measurements to estimate spacecraft motion relative to asteroid surfaces. I investigate different feature-tracking methods and their application to spacecraft navigation.
+My work in optical navigation includes image-based methods for estimating spacecraft motion relative to small bodies. This involves feature detection and tracking, visual odometry, and the use of optical measurements in navigation systems. I have investigated methods including SIFT, ORB and KLT feature tracking, together with RANSAC-based outlier rejection and the integration of visual odometry with range measurements.
 
-I am also involved in the ESA Hera mission, processing spacecraft images for boulder and particle detection and tracking in the environment around the Didymos–Dimorphos system.
+I am also involved in image processing for ESA's Hera mission, focusing on the detection and tracking of boulders and particles in the Didymos–Dimorphos system using Hera images. This includes particle detection, track association and trajectory estimation across successive images.
 
-## Previous Research
 
-### X-ray Pulsar Navigation
+## Spacecraft Dynamics and Trajectory Analysis in Very Low Earth Orbit (VLEO)
 
-My doctoral research investigated X-ray pulsar-based navigation for autonomous spacecraft positioning in LEO and deep-space environments. This involved developing and assessing navigation algorithms, covering X-ray signal generation and processing, measurement modelling, and spacecraft state estimation using pulsar observations.
+My research involves numerical modelling and simulation of spacecraft motion under gravitational and non-gravitational perturbations. This includes orbital propagation, relative motion analysis and the assessment of spacecraft manoeuvre requirements in different orbital environments.
 
-### Spacecraft Dynamics and Manoeuvres in Very Low Earth Orbit (VLEO)
+Applications include VLEO satellite operations, where I investigated orbital decay under atmospheric drag and solar activity variations, as well as electric propulsion-based orbit maintenance strategies. I have also worked on the analysis of close-encounter dynamics within asteroid binary systems and satellite constellations.
 
-My previous research investigated the feasibility of satellite operations in VLEO, where increased atmospheric drag leads to rapid orbital decay and introduces significant uncertainty in orbit prediction. I studied the effects of atmospheric drag and solar activity on orbital evolution, including the prediction of atmospheric density using observations from previous solar cycles.
 
-The work also examined propulsion-based orbit maintenance strategies for a satellite equipped with a dual-thruster electric propulsion system. I analysed the required ΔV, thrusting frequency and thrust magnitude across different operational altitudes, altitude-drop thresholds and firing durations.
+## X-ray Pulsar Navigation
 
-### Satellite Constellation Conjunction Characterisation and Assessment
+My doctoral research focused on autonomous X-ray pulsar navigation for spacecraft operating in Earth orbit and deep space. I developed an end-to-end navigation pipeline covering pulsar selection, observation-based measurement modelling, navigation geometry and spacecraft state estimation.
 
-My previous research also investigated short-term conjunction behaviour within the Starlink constellation, considering a scenario in which one spacecraft becomes non-operational and evolves under natural orbital perturbations while the remaining spacecraft continue along their nominal trajectories.
+The work used observations from NASA's NICER instrument to investigate pulsar signal characteristics and measurement performance. Extended Kalman filtering was used to estimate spacecraft position, velocity and clock states in LEO and interplanetary scenarios.
 
-I characterised conjunctions according to their encounter geometry, distinguishing between coplanar, near-coplanar and out-of-plane encounters. The analysis examined the different dynamical mechanisms behind these conjunction types, their orbital distributions, relative velocities and associated collision probabilities. The results helped characterise the conjunction environment and its implications for collision avoidance in large satellite constellations.
+
+## Space Situational Awareness and Conjunction Analysis
+
+My work in space situational awareness includes the characterisation of close approaches within large satellite constellations. I investigated endogenous conjunctions in the Starlink constellation, considering the orbital evolution of a non-operational satellite relative to the remaining operational spacecraft.
+
+The analysis classified conjunctions according to their encounter geometry and relative velocity, and examined their orbital distributions and collision probabilities. This work contributes to understanding conjunction behaviour and the different collision risks associated with close encounters in increasingly congested orbital environments.
 
 
