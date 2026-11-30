@@ -29,7 +29,7 @@ The projects below highlight my contributions to current research activities and
     <img src="/images/projects/hera.jpg" alt="ESA Hera mission">
     <div class="project-card-content">
       <h3>Hera Mission</h3>
-      <p>Image Processing, Boulder Detection and Particle Tracking</p>
+      <p>Image Processing, Debris Detection and Tracking</p>
     </div>
   </a>
 
