@@ -6,7 +6,7 @@ author_profile: true
 
 ---
 
-# Satellite Conjunction Characterisation and Assessment
+# Space Situational Awareness and Conjunction Analysis
 
 ## Project Overview
 
