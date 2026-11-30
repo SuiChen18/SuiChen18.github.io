@@ -18,18 +18,19 @@ My work in optical navigation includes image-based methods for estimating spacec
 I am also involved in image processing for ESA's Hera mission, focusing on the detection and tracking of boulders and particles in the Didymos–Dimorphos system using Hera images. This includes particle detection, track association and trajectory estimation across successive images.
 
 
+## X-ray Pulsar Navigation
+
+My doctoral research focused on autonomous X-ray pulsar navigation for spacecraft operating in Earth orbit and deep space. I developed an end-to-end navigation pipeline covering pulsar selection, observation-based measurement modelling, navigation geometry and spacecraft state estimation.
+
+The work used observations from NASA's NICER instrument to investigate pulsar signal characteristics and measurement performance. Extended Kalman filtering was used to estimate spacecraft position, velocity and clock states in LEO and interplanetary scenarios.
+
+
 ## Spacecraft Dynamics and Trajectory Analysis in Very Low Earth Orbit (VLEO)
 
 My research involves numerical modelling and simulation of spacecraft motion under gravitational and non-gravitational perturbations. This includes orbital propagation, relative motion analysis and the assessment of spacecraft manoeuvre requirements in different orbital environments.
 
 Applications include VLEO satellite operations, where I investigated orbital decay under atmospheric drag and solar activity variations, as well as electric propulsion-based orbit maintenance strategies. I have also worked on the analysis of close-encounter dynamics within asteroid binary systems and satellite constellations.
 
-
-## X-ray Pulsar Navigation
-
-My doctoral research focused on autonomous X-ray pulsar navigation for spacecraft operating in Earth orbit and deep space. I developed an end-to-end navigation pipeline covering pulsar selection, observation-based measurement modelling, navigation geometry and spacecraft state estimation.
-
-The work used observations from NASA's NICER instrument to investigate pulsar signal characteristics and measurement performance. Extended Kalman filtering was used to estimate spacecraft position, velocity and clock states in LEO and interplanetary scenarios.
 
 
 ## Space Situational Awareness and Conjunction Analysis
