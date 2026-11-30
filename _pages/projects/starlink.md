@@ -1,6 +1,6 @@
 ---
 permalink: /projects/starlink/
-title: "Starlink Conjunction Analysis"
+title: "Starlink Constellation"
 layout: single
 author_profile: true
 
