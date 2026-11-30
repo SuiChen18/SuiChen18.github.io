@@ -7,7 +7,35 @@ author_profile: true
 ---
 ## Publications
 
-Your publication list goes here.
+
+## Publications
+
+### Journal Articles
+
+1. **S. Chen**, S. Soldini. (2026). Asteroid Autonomous Hovering Strategies and GNC Operation Pipeline. *Journal of Guidance, Control, and Dynamics*. **Under Review**.
+
+2. **S. Chen**, E. Parent, N. Rea and F. Topputo. (2026). Pulsar Selection Criteria and Performance Evaluation of Autonomous X-ray Pulsar Navigation Systems. *Acta Astronautica*, 246, 592–612. [https://doi.org/10.1016/j.actaastro.2026.04.039](https://doi.org/10.1016/j.actaastro.2026.04.039).
+
+3. **S. Chen**, K. B. N. Athreyas and E. Lansard. (2024). Orbit Manoeuvre Strategies for Very Low Earth Orbit (VLEO) Satellites under Solar Activity and Drag Effects. *Journal of the British Interplanetary Society*, 77, 223–228. [https://doi.org/10.59332/jbis-077-07-0223](https://doi.org/10.59332/jbis-077-07-0223).
+
+### Conference Papers
+
+1. J. Beioley, **S. Chen**, S. Machnitzky, M. Vasile, S. Soldini and M. Ceccaroni. (2026). Ion Beam Deflection of 2026 PDC27: Mission Performance, Proximity Operations, and Post-Deflection Returns in the PDC 2027 Hypothetical Impact Scenario. *10th IAA Planetary Defense Conference 2027 Proceedings*. **Under Review**.
+
+2. **S. Chen**, S. Soldini. (2026). A Novel Integrated X-ray Pulsar and Vision-based Navigation for Asteroid Close Approach. *IEEE Navigation Conference (NAVICON) 2026 Proceedings*, 1–6.
+
+3. **S. Chen**, E. Parent, N. Rea and F. Topputo. (2026). A Systematic Pulsar Selection Strategy for X-ray Pulsar Navigation. *IEEE Navigation Conference (NAVICON) 2026 Proceedings*, 1–6.
+
+4. **S. Chen** and F. Topputo. (2024). Orbit Determination for X-ray Pulsar Navigation with the Aid of Artificial Neural Networks. *75th International Astronautical Congress*, IAC-24,C1,IP,15,x83073. *IAC Proceedings*, 1–9.
+
+5. **S. Chen** and F. Topputo. (2024). Autonomous Navigation Using Integrated X-ray Pulsar and Optical Measurements. *29th International Symposium on Space Flight Dynamics (ISSFD) Proceedings*, 1–7.
+
+6. **S. Chen**, K. B. N. Athreyas and E. Lansard. (2023). Orbit Manoeuvre Strategies for Very Low Earth Orbit (VLEO) Satellites. *74th International Astronautical Congress*, IAC-23-D1.4A.3. *IAC Proceedings*, 1–6.
+
+7. **S. Chen**. (2023). Integrated Optical and X-ray Pulsar Methods for Deep-space Autonomous Navigation Based on an Adaptive Nonlinear Filter. *Aerospace Science and Engineering – III Aerospace PhD-Days*. *Materials Research Proceedings*, 33. [https://doi.org/10.21741/9781644902677](https://doi.org/10.21741/9781644902677).
+
+8. **S. Chen** and D. Amato. (2023). Dynamical Characterisation of Endogenous Conjunctions within the Starlink Constellation. *33rd AAS/AIAA Space Flight Mechanics Meeting Proceedings*, AAS 23-308.
+
 
 ## Conference & Professional Activities
 
