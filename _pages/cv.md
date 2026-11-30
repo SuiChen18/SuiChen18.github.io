@@ -12,7 +12,7 @@ redirect_from:
 Education
 ======
 * Ph.D in Aerospace Engineering, Politecnico di Milano, Italy, 2022-2025
-* MEng in Aeronautical Engineering, Imperial College London, UK 2018-2022
+* MEng in Aeronautical Engineering, Imperial College London, UK, 2018-2022
 
 Work experience
 ======
