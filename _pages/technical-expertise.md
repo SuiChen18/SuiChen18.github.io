@@ -15,7 +15,7 @@ I also work on GNC algorithms for planetary-defence applications, including spac
 
 My work in optical navigation includes image-based methods for estimating spacecraft motion relative to small bodies. This involves feature detection and tracking, visual odometry, and the use of optical measurements in navigation systems. I have investigated methods including SIFT, ORB and KLT feature tracking, together with RANSAC-based outlier rejection and the integration of visual odometry with range measurements.
 
-I am also involved in image processing for ESA's Hera mission, focusing on the detection and tracking of boulders and particles in the Didymos–Dimorphos system using Hera images. This includes particle detection, track association and trajectory estimation across successive images.
+I am also involved in image processing for ESA's Hera mission, focusing on the detection and tracking of orbiting debris and boulders aroud the Didymos–Dimorphos system using Hera images. This includes particle detection, track association and trajectory estimation across successive images.
 
 
 ## X-ray Pulsar Navigation
