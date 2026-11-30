@@ -5,7 +5,7 @@ author_profile: true
 
 ---
 
-My research and engineering work focuses on autonomous spacecraft guidance, navigation and control (GNC), particularly for proximity operations around small bodies. My work also covers optical navigation, X-ray pulsar navigation, spacecraft dynamics and space situational awareness. The projects below highlight my contributions to current research activities, space missions and previous engineering studies.
+The projects below highlight my contributions to current research activities and space missions.
 
 <div class="project-grid">
 
