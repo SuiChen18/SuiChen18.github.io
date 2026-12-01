@@ -36,7 +36,7 @@ author_profile: true
 
 ## Professional Activities
 
-### IAC 2025 – Next Generation Plenary Panellist
+### IAC 2025 - Next Generation Plenary Panellist
 
 International Astronautical Congress 2025 | Sydney, Australia
 
@@ -75,7 +75,7 @@ I shared my research on autonomous spacecraft navigation using X-ray pulsars, di
 
 ## United Nations COPUOS - Legal Subcommittee (LSC) 2025
 
-Selected SGAC Delegate | 5–16 May 2025 | Vienna, Austria
+*Selected SGAC Delegate | 5–16 May 2025 | Vienna, Austria*
 
 Selected as a delegate of the Space Generation Advisory Council (SGAC) to participate in the 64th Session of the United Nations Committee on the Peaceful Uses of Outer Space (COPUOS) Legal Subcommittee (LSC), held at the United Nations Office in Vienna, Austria.
 
