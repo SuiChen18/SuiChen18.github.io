@@ -11,59 +11,55 @@ redirect_from:
 ## Education
 
 **Ph.D. in Space Engineering**  
-*Politecnico di Milano, Milan, Italy | November 2022 – October 2025*
+*Politecnico di Milano, Milan, Italy | November 2022 - October 2025*
 
 Thesis: *Autonomous Navigation Using X-ray Pulsars and Integrated Sensor Systems*
 
 **MEng in Aeronautical Engineering**  
-*Imperial College London, London, UK | October 2018 – July 2022*
+*Imperial College London, London, UK | October 2018 - July 2022*
 
 Thesis: *Stability and Control of Satellite Constellations*
 
 ## Research & Professional Experience
 
 **Postdoctoral Research Associate**  
-*Zero-G AstroLab, University of Liverpool, UK | November 2025 – Present*
+*Zero-G AstroLab, University of Liverpool, UK | November 2025 - Present*
 
 Working on autonomous Guidance, Navigation and Control (GNC) systems for small-body proximity operations.
 
 **Visiting Researcher**  
-*MAGNESIA Group, Institute of Space Sciences (ICE-CSIC), Barcelona, Spain | November 2024 – April 2025*
+*MAGNESIA Group, Institute of Space Sciences (ICE-CSIC), Barcelona, Spain | November 2024 - April 2025*
 
 Worked on the ERC-funded DeepSpacePULSE project, investigating the viability of X-ray pulsar-based autonomous navigation systems for deep-space exploration.
 
 **Research Assistant**  
-*Satellite Research Centre, Nanyang Technological University, Singapore | August 2022 – November 2022*
+*Satellite Research Centre, Nanyang Technological University, Singapore | August 2022 - November 2022*
 
 Investigated the effects of solar activity and atmospheric drag on satellite orbital lifetime, together with orbit maintenance strategies for a VLEO satellite mission.
 
 **Master's Research Student**  
-*Computational Astrodynamics Research Group, Imperial College London, UK | October 2021 – June 2022*
+*Computational Astrodynamics Research Group, Imperial College London, UK | October 2021 - June 2022*
 
 Modelled the dynamical behaviour of satellites in the Starlink constellation and performed high-resolution conjunction assessments.
 
 **Co-founder and Avionics Team Lead**  
-*Karman Space Programme, Imperial College London, UK | September 2021 – June 2022*
+*Karman Space Programme, Imperial College London, UK | September 2021 - June 2022*
 
 Led a multidisciplinary team of approximately 50 undergraduate and postgraduate students across eight departments, working towards the development of reusable liquid-propellant rockets.
 
 **Research Assistant**  
-*Space Geodesy and Navigation Laboratory, University College London, UK | June 2021 – September 2021*
+*Space Geodesy and Navigation Laboratory, University College London, UK | June 2021 - September 2021*
 
 Analysed and compared orbit prediction performance for VLEO satellites using different atmospheric density models.
 
 **Undergraduate Research Student**  
-*Department of Aeronautics, Imperial College London, UK | May 2021 – June 2021*
+*Department of Aeronautics, Imperial College London, UK | May 2021 - June 2021*
 
-Performed orbit determination for the GNC subsystem of a proposed Earth–Mars transit spacecraft.
+Performed orbit determination for the GNC subsystem of a proposed Earth-Mars transit spacecraft.
 
 ## Technical Skills
 
-**Programming:** MATLAB, Python, C++, LaTeX
-
-**Engineering Software:** PTC Creo, 3DEXPERIENCE, Fusion 360, Abaqus, XFoil, Star-CCM+
-
-**Other Tools:** Docker
+**Programming:** Python, MATLAB, C++
 
 ## Selected Conference Presentations
 
@@ -90,5 +86,5 @@ Performed orbit determination for the GNC subsystem of a proposed Earth–Mars t
 *Department of Aeronautics, Imperial College London | 2021*
 
 **Tutor – Physics and Geography**  
-*SaiKe Tuition Centre, Singapore | 2018 – 2021*
+*SaiKe Tuition Centre, Singapore | 2018 - 2021*
 
