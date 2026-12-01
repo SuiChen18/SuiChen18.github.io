@@ -25,7 +25,7 @@ Thesis: *Stability and Control of Satellite Constellations*
 **Postdoctoral Research Associate**  
 *Zero-G AstroLab, University of Liverpool, UK | November 2025 – Present*
 
-Working on autonomous Guidance, Navigation and Control (GNC) systems for asteroid exploration.
+Working on autonomous Guidance, Navigation and Control (GNC) systems for small-body proximity operations.
 
 **Visiting Researcher**  
 *MAGNESIA Group, Institute of Space Sciences (ICE-CSIC), Barcelona, Spain | November 2024 – April 2025*
