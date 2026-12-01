@@ -71,3 +71,24 @@ I shared my research on autonomous spacecraft navigation using X-ray pulsars, di
     IAC 2025 Next Generation Plenary panellists.
   </figcaption>
 </figure>
+
+
+## United Nations COPUOS - Legal Subcommittee (LSC) 2025
+
+**Selected SGAC Delegate | 5–16 May 2025 | Vienna, Austria**
+
+Selected as a delegate of the Space Generation Advisory Council (SGAC) to participate in the 64th Session of the United Nations Committee on the Peaceful Uses of Outer Space (COPUOS) Legal Subcommittee (LSC), held at the United Nations Office in Vienna, Austria.
+
+Attended the session in person, engaging with discussions on international space law, space traffic management, space debris, space resource utilisation, and the long-term sustainability of outer space activities. The LSC serves as an important international forum for addressing the legal frameworks governing the peaceful exploration and use of outer space.
+
+<figure class="project-figure">
+  <div class="activity-photo-grid">
+    <img src="/images/activities/copuos2025/UN_solo.jpg"
+         alt="Sui Chen attending the 64th COPUOS Legal Subcommittee session at the United Nations Office in Vienna." />
+    <img src="/images/activities/copuos2025/UN_group.jpg"
+         alt="Group photograph with participants at the 64th COPUOS Legal Subcommittee session." />
+  </div>
+  <figcaption>
+    Participation as an SGAC delegate at the 64th Session of the COPUOS Legal Subcommittee, United Nations Office at Vienna, May 2025.
+  </figcaption>
+</figure>
