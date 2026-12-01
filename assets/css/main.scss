@@ -162,3 +162,11 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Display profile picture as a rectangular portrait */
+.author__avatar img {
+  border-radius: 0 !important;
+  width: 180px;
+  height: auto;
+  object-fit: contain;
+}
