@@ -7,57 +7,88 @@ redirect_from:
   - /resume
 ---
 
-{% include base_path %}
 
-Education
-======
-* Ph.D in Aerospace Engineering, Politecnico di Milano, Italy, 2022-2025
-* MEng in Aeronautical Engineering, Imperial College London, UK, 2018-2022
+## Education
 
-Work experience
-======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+**Ph.D. in Space Engineering**  
+*Politecnico di Milano, Milan, Italy | November 2022 – October 2025*
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+Thesis: *Autonomous Navigation Using X-ray Pulsars and Integrated Sensor Systems*
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
-======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+**MEng in Aeronautical Engineering**  
+*Imperial College London, London, UK | October 2018 – July 2022*
 
-Publications
-======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+Thesis: *Stability and Control of Satellite Constellations*
+
+## Research & Professional Experience
+
+**Postdoctoral Research Associate**  
+*Zero-G AstroLab, University of Liverpool, UK | November 2025 – Present*
+
+Working on autonomous Guidance, Navigation and Control (GNC) systems for asteroid exploration.
+
+**Visiting Researcher**  
+*MAGNESIA Group, Institute of Space Sciences (ICE-CSIC), Barcelona, Spain | November 2024 – April 2025*
+
+Worked on the ERC-funded DeepSpacePULSE project, investigating the viability of X-ray pulsar-based autonomous navigation systems for deep-space exploration.
+
+**Research Assistant**  
+*Satellite Research Centre, Nanyang Technological University, Singapore | August 2022 – November 2022*
+
+Investigated the effects of solar activity and atmospheric drag on satellite orbital lifetime, together with orbit maintenance strategies for a VLEO satellite mission.
+
+**Master's Research Student**  
+*Computational Astrodynamics Research Group, Imperial College London, UK | October 2021 – June 2022*
+
+Modelled the dynamical behaviour of satellites in the Starlink constellation and performed high-resolution conjunction assessments.
+
+**Co-founder and Avionics Team Lead**  
+*Karman Space Programme, Imperial College London, UK | September 2021 – June 2022*
+
+Led a multidisciplinary team of approximately 50 undergraduate and postgraduate students across eight departments, working towards the development of reusable liquid-propellant rockets.
+
+**Research Assistant**  
+*Space Geodesy and Navigation Laboratory, University College London, UK | June 2021 – September 2021*
+
+Analysed and compared orbit prediction performance for VLEO satellites using different atmospheric density models.
+
+**Undergraduate Research Student**  
+*Department of Aeronautics, Imperial College London, UK | May 2021 – June 2021*
+
+Performed orbit determination for the GNC subsystem of a proposed Earth–Mars transit spacecraft.
+
+## Technical Skills
+
+**Programming:** MATLAB, Python, C++, LaTeX
+
+**Engineering Software:** PTC Creo, 3DEXPERIENCE, Fusion 360, Abaqus, XFoil, Star-CCM+
+
+**Other Tools:** Docker
+
+## Selected Conference Presentations
+
+- *A Novel Integrated X-ray Pulsar and Vision-based Navigation for Asteroid Close Approach.* IEEE Navigation Conference (NAVICON 2026), Munich, Germany.
+- *A Systematic Pulsar Selection Strategy for X-ray Pulsar Navigation.* IEEE Navigation Conference (NAVICON 2026), Munich, Germany.
+- *X-ray Pulsar Autonomous Navigation for Spacecraft: Pulsar Selection Criteria.* 7th Institute of Space Studies of Catalonia (IEEC) Forum, Barcelona, Spain, June 2025.
+- *Enhanced Autonomous Navigation with Combined X-ray Pulsar and Optical Sensor Integration.* 11th ESA Workshop on Satellite Navigation Technologies (NAVITEC 2024), ESTEC, the Netherlands, December 2024.
+- *Orbit Determination for X-ray Pulsar Navigation with the Aid of Artificial Neural Networks.* 75th International Astronautical Congress (IAC), Milan, Italy, October 2024.
+- *Autonomous Navigation Using Integrated X-ray Pulsar and Optical Measurements.* 29th International Symposium on Space Flight Dynamics (ISSFD), Darmstadt, Germany, April 2024.
+- *Orbit Manoeuvre Strategies for Very Low Earth Orbit (VLEO) Satellites.* 74th International Astronautical Congress (IAC), Baku, Azerbaijan, October 2023.
+- *Dynamical Characterisation of Endogenous Conjunctions within the Starlink Constellation.* Space Capacity Allocation for the Sustainability of Space Activities Workshop, Milan, Italy, June 2023.
+
+## Awards & Grants
+
+- Aerospace Travel Award, CHF 500 (2025).
+- Imperial Hackstarter Programme, £500 (2021).
+- Old Centralians' Trust General Award – Research Grant, £2,500 (2021).
+- Aeronautics Second Year Applications Second Prize, Imperial College London (2020).
+- Oei Poh In Academic Excellence Award, Singapore (2016).
+
+## Teaching Experience
+
+**Teaching Assistant – Year 1 Mathematics**  
+*Department of Aeronautics, Imperial College London | 2021*
+
+**Tutor – Physics and Geography**  
+*SaiKe Tuition Centre, Singapore | 2018 – 2021*
+
