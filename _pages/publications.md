@@ -7,9 +7,6 @@ author_profile: true
 ---
 ## Publications
 
-
-## Publications
-
 ### Journal Articles
 
 1. **S. Chen**, S. Soldini. (2026). Asteroid Autonomous Hovering Strategies and GNC Operation Pipeline. *Journal of Guidance, Control, and Dynamics*. **Under Review**.
