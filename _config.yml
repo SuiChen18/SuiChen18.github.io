@@ -23,7 +23,7 @@ repository               : "SuiChen18/SuiChen18.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile_cs.png"
   name             : "Sui Chen"
   pronouns         : # example: "she/her"  
   bio              : "Postdoctoral Research Associate | Space Engineer"
