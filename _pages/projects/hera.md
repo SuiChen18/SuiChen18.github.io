@@ -10,7 +10,7 @@ author_profile: true
 
 ## Project Overview
 
-The European Space Agency (ESA)'s Hera mission is investigating the Didymos–Dimorphos binary asteroid system, following NASA's DART impact in September 2022. By studying the consequences of the impact, Hera aims to improve our understanding of asteroid deflection and support future planetary defence missions.
+The European Space Agency (ESA)'s Hera mission is investigating the Didymos-Dimorphos binary asteroid system, following NASA's DART impact in September 2022. By studying the consequences of the impact, Hera aims to improve our understanding of asteroid deflection and support future planetary defence missions.
 
 In November 2026, the mission released its first detailed close-up images of Dimorphos, revealing new surface features and hundreds of previously unknown debris and particles around the binary system.
 
