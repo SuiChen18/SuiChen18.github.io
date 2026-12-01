@@ -34,7 +34,7 @@ author_profile: true
 8. **S. Chen** and D. Amato. (2023). Dynamical Characterisation of Endogenous Conjunctions within the Starlink Constellation. *33rd AAS/AIAA Space Flight Mechanics Meeting Proceedings*, AAS 23-308.
 
 
-## Conference & Professional Activities
+## Professional Activities
 
 ### IAC 2025 – Next Generation Plenary Panellist
 
