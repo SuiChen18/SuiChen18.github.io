@@ -40,7 +40,7 @@ author_profile: true
 
 International Astronautical Congress 2025 | Sydney, Australia
 
-Selected as a panellist for the IAC 2025 Next Generation Plenary, under the theme *Resource Responsibility: Lands, Oceans, and Space*.
+I was selected as a panellist for the IAC 2025 Next Generation Plenary, under the theme *Resource Responsibility: Lands, Oceans, and Space*.
 
 I shared my research on autonomous spacecraft navigation using X-ray pulsars, discussing how natural celestial sources could reduce spacecraft dependence on Earth-based ground station infrastructure and support more autonomous and sustainable space exploration.
 
@@ -77,9 +77,9 @@ I shared my research on autonomous spacecraft navigation using X-ray pulsars, di
 
 Selected SGAC Delegate | 5–16 May 2025 | Vienna, Austria
 
-Selected as a delegate of the Space Generation Advisory Council (SGAC) to participate in the 64th Session of the United Nations Committee on the Peaceful Uses of Outer Space (COPUOS) Legal Subcommittee (LSC), held at the United Nations Office in Vienna, Austria.
+I was selected as a delegate of the Space Generation Advisory Council (SGAC) to participate in the 64th Session of the United Nations Committee on the Peaceful Uses of Outer Space (COPUOS) Legal Subcommittee (LSC), held at the United Nations Office in Vienna, Austria.
 
-Attended the session in person, engaging with discussions on international space law, space traffic management, space debris, space resource utilisation, and the long-term sustainability of outer space activities. The LSC serves as an important international forum for addressing the legal frameworks governing the peaceful exploration and use of outer space.
+During the session, I engaged with discussions on international space law, space traffic management, space debris, space resource utilisation, and the long-term sustainability of outer space activities. The LSC serves as an important international forum for addressing the legal frameworks governing the peaceful exploration and use of outer space.
 
 <figure class="project-figure">
   <div class="activity-photo-grid">
