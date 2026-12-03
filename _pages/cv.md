@@ -30,7 +30,7 @@ Working on autonomous Guidance, Navigation and Control (GNC) systems for small-b
 **Visiting Researcher**  
 *MAGNESIA Group, Institute of Space Sciences (ICE-CSIC), Barcelona, Spain | November 2024 - April 2025*
 
-Worked on the ERC-funded DeepSpacePULSE project, investigating the viability of X-ray pulsar-based autonomous navigation systems for deep-space exploration.
+Led the ERC-funded DeepSpacePULSE project, developing an end-to-end autonomous X-ray pulsar navigation pipeline.
 
 **Research Assistant**  
 *Satellite Research Centre, Nanyang Technological University, Singapore | August 2022 - November 2022*
