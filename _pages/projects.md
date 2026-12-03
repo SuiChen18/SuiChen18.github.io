@@ -54,7 +54,7 @@ The projects below highlight my contributions to current research activities and
     <img src="/images/projects/starlink.jpg" alt="Starlink constellation">
     <div class="project-card-content">
       <h3>Starlink Constellation</h3>
-      <p>Space Situational Awareness and Conjunction Analysis</p>
+      <p>Relative Motion and Conjunction Analysis</p>
     </div>
   </a>
 
