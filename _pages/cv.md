@@ -10,7 +10,7 @@ redirect_from:
 
 ## Education
 
-**Ph.D. in Space Engineering**  
+**Ph.D. in Aerospace Engineering**  
 *Politecnico di Milano, Milan, Italy | November 2022 - October 2025*
 
 Thesis: *Autonomous Navigation Using X-ray Pulsars and Integrated Sensor Systems*
