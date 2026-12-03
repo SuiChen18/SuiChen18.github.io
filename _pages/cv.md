@@ -20,7 +20,7 @@ Thesis: *Autonomous Navigation Using X-ray Pulsars and Integrated Sensor Systems
 
 Thesis: *Stability and Control of Satellite Constellations*
 
-## Research & Professional Experience
+## Professional Experience
 
 **Postdoctoral Research Associate**  
 *Zero-G AstroLab, University of Liverpool, UK | November 2025 - Present*
