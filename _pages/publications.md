@@ -40,9 +40,9 @@ author_profile: true
 
 International Astronautical Congress 2025 | Sydney, Australia
 
-I was selected as a panellist for the IAC 2025 Next Generation Plenary, under the theme *Resource Responsibility: Lands, Oceans, and Space*.
+I was invited to speak as a panellist at the IAC 2025 Next Generation Plenary, under the theme *Resource Responsibility: Lands, Oceans, and Space*.
 
-I shared my research on autonomous spacecraft navigation using X-ray pulsars, discussing how natural celestial sources could reduce spacecraft dependence on Earth-based ground station infrastructure and support more autonomous and sustainable space exploration.
+I shared my research on autonomous spacecraft navigation using X-ray pulsars, and discussed how natural celestial sources could reduce spacecraft dependence on Earth-based ground station infrastructure and support more autonomous and sustainable space exploration.
 
 <div class="activity-photo-grid">
 
