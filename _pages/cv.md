@@ -60,6 +60,7 @@ Performed orbit determination for the GNC subsystem of a proposed Earth-Mars tra
 ## Technical Skills
 
 **Programming:** Python, MATLAB/Simulink, C++
+
 **Tools:** Git, GitHub, Visual Studio Code, OpenCV, NAIF SPICE Toolkit (CSPICE)
 
 ## Selected Conference Presentations
