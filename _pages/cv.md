@@ -40,7 +40,7 @@ Investigated the effects of solar activity and atmospheric drag on satellite orb
 **Master's Research Student**  
 *Computational Astrodynamics Research Group, Imperial College London, UK | October 2021 - June 2022*
 
-Modelled the dynamical behaviour of satellites in the Starlink constellation and performed high-resolution conjunction assessments.
+Modelled Starlink orbital and relative dynamics to investigate self-induced conjunctions arising from spacecraft failure, and performed high-resolution conjunction assessments, analysing relative trajectories, encounter geometry and close-approach conditions
 
 **Co-founder and Avionics Team Lead**  
 *Karman Space Programme, Imperial College London, UK | September 2021 - June 2022*
