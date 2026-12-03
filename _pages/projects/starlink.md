@@ -6,7 +6,7 @@ author_profile: true
 
 ---
 
-# Space Situational Awareness and Conjunction Analysis
+# Relative Motion and Conjunction Analysis
 
 ## Project Overview
 
