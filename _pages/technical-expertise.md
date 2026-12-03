@@ -33,10 +33,10 @@ Applications include VLEO satellite operations, where I investigated orbital dec
 
 
 
-## Space Situational Awareness and Conjunction Analysis
+## Relative Orbital Motion and Conjunction Analysis
 
-My work in space situational awareness includes the characterisation of close approaches within large satellite constellations. I investigated endogenous conjunctions in the Starlink constellation, considering the orbital evolution of a non-operational satellite relative to the remaining operational spacecraft.
+My work in orbital dynamics includes the analysis of relative motion between spacecraft within large satellite constellations. I investigated self-induced conjunctions in the Starlink constellation, modelling the relative orbital evolution of a non-operational satellite and the remaining operational spacecraft.
 
-The analysis classified conjunctions according to their encounter geometry and relative velocity, and examined their orbital distributions and collision probabilities. This work contributes to understanding conjunction behaviour and the different collision risks associated with close encounters in increasingly congested orbital environments.
+The analysis classified conjunctions according to their encounter geometry and relative velocity, with their orbital distributions and associated collision probabilities also assessed. This work contributes to understanding relative orbital motion within mega-constellation and its role in spacecraft proximity and collision risk analysis.
 
 
